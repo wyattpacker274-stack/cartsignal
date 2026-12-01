@@ -1,45 +1,44 @@
 {
-  "previousStamp": "2026-11-16",
+  "previousStamp": "2026-11-24",
   "added": [],
   "dropped": [],
   "improved": [
     {
-      "domain": "allbirds.com",
+      "domain": "chubbiesshorts.com",
       "platform": "Shopify",
-      "from": 57,
-      "to": 77,
+      "from": 63,
+      "to": 83,
       "delta": 20,
       "blocked": false,
       "unblocked": false
-    }
-  ],
-  "regressed": [
+    },
     {
       "domain": "oliveandjune.com",
       "platform": "Shopify",
-      "from": 90,
-      "to": 88,
-      "delta": -2,
+      "from": 88,
+      "to": 90,
+      "delta": 2,
       "blocked": false,
       "unblocked": false
     },
     {
       "domain": "tower28beauty.com",
       "platform": "Shopify",
-      "from": 97,
-      "to": 95,
-      "delta": -2,
+      "from": 95,
+      "to": 97,
+      "delta": 2,
       "blocked": false,
       "unblocked": false
     }
   ],
+  "regressed": [],
   "newlyBlocked": [],
   "changes": [
     {
-      "domain": "allbirds.com",
+      "domain": "chubbiesshorts.com",
       "platform": "Shopify",
-      "from": 57,
-      "to": 77,
+      "from": 63,
+      "to": 83,
       "delta": 20,
       "blocked": false,
       "unblocked": false
@@ -47,18 +46,18 @@
     {
       "domain": "oliveandjune.com",
       "platform": "Shopify",
-      "from": 90,
-      "to": 88,
-      "delta": -2,
+      "from": 88,
+      "to": 90,
+      "delta": 2,
       "blocked": false,
       "unblocked": false
     },
     {
       "domain": "tower28beauty.com",
       "platform": "Shopify",
-      "from": 97,
-      "to": 95,
-      "delta": -2,
+      "from": 95,
+      "to": 97,
+      "delta": 2,
       "blocked": false,
       "unblocked": false
     }

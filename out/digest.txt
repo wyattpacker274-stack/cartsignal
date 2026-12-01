@@ -1,11 +1,10 @@
-CartSignal scan — 2026-11-24
-18/24 reachable · mean 75 · 5 blocked
+CartSignal scan — 2026-12-01
+18/24 reachable · mean 76 · 5 blocked
 
-Compared with 2026-11-16
-Gains: allbirds.com: 57 -> 77 (+20)
-Drops: oliveandjune.com: 90 -> 88 (-2) | tower28beauty.com: 97 -> 95 (-2)
+Compared with 2026-11-24
+Gains: chubbiesshorts.com: 63 -> 83 (+20) | oliveandjune.com: 88 -> 90 (+2) | tower28beauty.com: 95 -> 97 (+2)
 
-Top: rothys.com 97, untuckit.com 97, awaytravel.com 95
+Top: rothys.com 97, untuckit.com 97, tower28beauty.com 97
 Bottom: onsen.com 22, curology.com 43, quip.com 45
 
 https://wyattpacker274-stack.github.io/cartsignal/
