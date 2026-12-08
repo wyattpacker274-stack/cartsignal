@@ -1,8 +1,8 @@
-CartSignal scan — 2026-12-01
-18/24 reachable · mean 76 · 5 blocked
+CartSignal scan — 2026-12-08
+18/24 reachable · mean 74 · 5 blocked
 
-Compared with 2026-11-24
-Gains: chubbiesshorts.com: 63 -> 83 (+20) | oliveandjune.com: 88 -> 90 (+2) | tower28beauty.com: 95 -> 97 (+2)
+Compared with 2026-12-01
+Drops: allbirds.com: 77 -> 57 (-20) | chubbiesshorts.com: 83 -> 63 (-20)
 
 Top: rothys.com 97, untuckit.com 97, tower28beauty.com 97
 Bottom: onsen.com 22, curology.com 43, quip.com 45

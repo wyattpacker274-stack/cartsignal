@@ -1,8 +1,13 @@
 {
   "domain": "chubbiesshorts.com",
-  "score": 83,
-  "grade": "B",
+  "score": 63,
+  "grade": "C",
   "steps": [
+    {
+      "check": "Product markup",
+      "delta": 20,
+      "action": "Emit complete Product JSON-LD from the product template."
+    },
     {
       "check": "Machine-readable catalog",
       "delta": 11,
