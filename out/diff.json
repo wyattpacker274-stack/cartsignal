@@ -1,24 +1,25 @@
 {
-  "previousStamp": "2026-12-01",
+  "previousStamp": "2026-12-08",
   "added": [],
   "dropped": [],
-  "improved": [],
-  "regressed": [
+  "improved": [
     {
       "domain": "allbirds.com",
       "platform": "Shopify",
-      "from": 77,
-      "to": 57,
-      "delta": -20,
+      "from": 57,
+      "to": 77,
+      "delta": 20,
       "blocked": false,
       "unblocked": false
-    },
+    }
+  ],
+  "regressed": [
     {
-      "domain": "chubbiesshorts.com",
+      "domain": "oliveandjune.com",
       "platform": "Shopify",
-      "from": 83,
-      "to": 63,
-      "delta": -20,
+      "from": 90,
+      "to": 88,
+      "delta": -2,
       "blocked": false,
       "unblocked": false
     }
@@ -28,18 +29,18 @@
     {
       "domain": "allbirds.com",
       "platform": "Shopify",
-      "from": 77,
-      "to": 57,
-      "delta": -20,
+      "from": 57,
+      "to": 77,
+      "delta": 20,
       "blocked": false,
       "unblocked": false
     },
     {
-      "domain": "chubbiesshorts.com",
+      "domain": "oliveandjune.com",
       "platform": "Shopify",
-      "from": 83,
-      "to": 63,
-      "delta": -20,
+      "from": 90,
+      "to": 88,
+      "delta": -2,
       "blocked": false,
       "unblocked": false
     }
